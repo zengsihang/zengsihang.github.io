@@ -875,7 +875,8 @@ export const talks: TalkItem[] = [
   {
     title: "NatureBench: can coding agents match the published SOTA of Nature-family papers? (oral presentation)",
     venue: "Agent Evaluation Science Fall Symposium, New York",
-    date: "November 2026"
+    date: "November 2026",
+    slides: "/talks/naturebench-agenteval-2026.pdf"
   },
   {
     title: "Learning how interventions alter health dynamics from clinical records",
