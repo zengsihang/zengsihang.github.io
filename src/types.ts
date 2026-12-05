@@ -51,6 +51,8 @@ export interface TalkItem {
   title: string;
   venue: string;
   date: string;
+  /** Link to the talk's slides (e.g. a PDF under public/talks/). */
+  slides?: string;
 }
 
 export interface ServiceItem {

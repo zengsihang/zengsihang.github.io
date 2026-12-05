@@ -159,7 +159,7 @@ function splitAuthor(author: string) {
       {
         talks.map((talk) => (
           <li>
-            {talk.title}. <em>{talk.venue}</em>, {talk.date}.
+            {talk.title}. <em>{talk.venue}</em>, {talk.date}.{talk.slides && <>{" "}[<a href={talk.slides}>Slides</a>]</>}
           </li>
         ))
       }
